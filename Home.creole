@@ -1,0 +1,4 @@
+#Estructuras
+Definición de materiales:
+
+Es un elemento que puede transformarse y agruparse en los grupos de un conjunto. Los elementos del conjunto pueden tener naturaleza real, naturaleza virtual o ser totalmente abstractos. Por ejemplo, el conjunto formado por cuaderno, témperas, plastilinas, etc. se puede denominar material escolar. Al conjunto de cemento, acero, grava, arena, etc. se le puede llamar materiales de construcción. Se habla de material educativo refiriéndose a elementos como pinturas, lienzos, papel, etc.; pero también puede contener elementos abstractos como el conocimiento divulgado en los libros, la didáctica, o el apoyo multimedia y audiovisual. El material puede ser simple o complejo

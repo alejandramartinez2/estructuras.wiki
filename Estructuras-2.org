@@ -1,0 +1,30 @@
+* Estructuras
+* definición de estructuras:
+Una estructura es un conjunto de elemento unidos entre sí capaces de soportar los
+fuerzas que actúan sobre ella, con el objeto de conservar su forma.
+Las fuerzas que actúan sobre una estructura se denominan cargas y pueden ser de dos
+tipos: Fijas como el peso propio de un puente, que siempre actúa sobre los cuerpos; o variables,
+como el viento que no siempre actúa sobre los objetos.
+Las estructuras pueden ser naturales (creadas por la naturaleza como el esqueleto, las
+cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
+vehículos, las carreteras, los aviones, etc.).
+* Funciones de la estructura:
+¿Qué condiciones debe cumplir una estructura para que funcione bien?
+* 1 – Soportar cargas: 
+ Es la principal función de toda estructura ya que las fuerzas o
+cargas siempre están presentes en la naturaleza: la gravedad, el viento, el oleaje, etc.
+* 2 – Mantener la forma:
+ Es fundamental que las estructuras no se deformen, ya que si
+esto ocurriese, los cuerpos podrían romperse. Es lo que ocurre cuando los esfuerzos son muy
+grandes. Por ejemplo, en un accidente de coche, la carrocería siempre se deforma o araña
+dependiendo de la gravedad del impacto.
+* 3 – Proteger partes delicadas:
+ Una estructura debe proteger las partes delicadas de los
+objetos que los poseen. Por ejemplo, el esqueleto protege nuestros órganos internos, la carcasa de un ordenador protege el microprocesador, las tarjetas, etc. Pero hay estructuras que no
+tienen partes internas que proteger, como los puentes o las grúas.
+* 4. Ligeras:
+
+
+
+
+
